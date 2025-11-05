@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet adoption register page</title>
+    <link rel="stylesheet" href="CSS/pet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <div class="header">
+            
+            <div class="headlogo">
+                <img src="image/logo.png" alt="image">
+            </div>
+
+
+            <div class="headout">
+            <div class="headnav">
+                <li><a href="home.html"class="active">Home</a></li>
+                <li><a href="pet.html" >Pets</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="help.html">Help</a></li>
+            </div>
+            <div class="headsea">
+                <input type="text" placeholder="Search Pets">
+                <i class="bi bi-search" style="font-size: 24px;color: white;"></i>
+
+            </div>
+            </div>
+
+            <a href="#register">
+          <div class="reg">
+            Register
+          </div>
+        </a>
+        </div>
+    </header>
+
+
+
+
+
+<!--Login -->
+<div class="login" id="register">
+
+   <div class="log">
+    
+    <div class="loglt" id="lolt">
+        <h2>Register Free!</h2>
+        <input type="text" placeholder="Enter your email">
+        <input type="password" placeholder="Password">
+        <div class="logltin">
+            <button id="btnn">Login</button>
+            <p>Forget Yout Password?</p>
+        </div>
+        <h3>Sign Up Using</h3>
+        <div class="bor">
+            <i class="fa-brands fa-google"style="color: red;font-size: 30px;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <i class="fab fa-facebook-f"style="color: blue;font-size: 30px;"></i>&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+                <i class="bi bi-twitter text-info fs-3"style="color: blue;font-size: 30px;"></i>&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+               <i class="fab fa-instagram"style="color: purple;font-size: 30px;"></i>
+          
+        </div>
+        <div class="loglast">
+           <p>Don't have an account?</p> 
+           <a href="#signup">Create New Account</a>
+        </div>
+
+    </div>
+
+<div class="logrt">
+    <img src="image/log.png" alt="image">
+</div>
+
+
+
+   </div>
+   </div>
+
+
+
+   <div class="signup" id="signup">
+    <div class="sign">
+        
+        <div class="signlt">
+            <img src="image/sig.png" alt="image">
+        </div>
+        
+        <div class="signrt" id="sigrt" >
+                    <div class="cr" style="font-size: 40px;"><a href="index.html">&times;</a></div>
+            <h3>Sign Up</h3>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password"> <br>
+        <button id="bttn">Sign Up</button>
+        <p>Already Have an account? <a href="#register">Login</a></p>
+       
+        </div>
+    
+    </div>
+
+
+</div>
+
+
+
+
+<script>
+ document.getElementById("btnn").addEventListener("click", function(){
+     const mess = document.getElementById("lolt");
+         mess.innerHTML = '<img src="image/lo.png" alt="tick" style="width:150px; height:150px; margin-right:15px;"> Login Successfully';
+
+     mess.style.display = "flex";           
+     mess.style.justifyContent = "center"; 
+     mess.style.alignItems = "center"; 
+     mess.style.backgroundColor = "white";
+     mess.style.fontSize = "50px";
+     mess.style.color = "red";
+
+     setTimeout(() => {
+        window.location.href = "home.html";
+    }, 1000);  
+ });
+
+</script>
+
+<!--Hidden signup-->
+
+
+
+
+
+<script>
+ document.getElementById("bttn").addEventListener("click", function() {
+     const messg = document.getElementById("sigrt");
+      messg.innerHTML = '<img src="image/si.png" alt="tick" style="width:150px; height:150px; margin-right:15px;"> SignUp Successfully';
+
+     messg.style.display = "flex";           
+     messg.style.justifyContent = "center"; 
+     messg.style.alignItems = "center"; 
+     messg.style.backgroundColor = "white";
+     messg.style.fontSize = "50px";
+     messg.style.color = "red";
+
+     setTimeout(() => {
+        window.location.href = "home.html"
+    }, 1000);  
+ });
+
+ 
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--Home section-->
+
+<section class="homeout">
+ 
+ 
+  <div class="home">
+    
+    <div class="homelt">
+      <h1>Find Your <span>Forever Friend</span></h1>
+      <p>Every pet deserves a loving home, and every heart deserves the joy of a furry  (or feathered!) companion. Browse adorable pets waiting to be adopted and  start your journey toward unconditional love today </p>
+      <a href="pet.html" class="ho1">Adopt Now</a> <a href="pet.html" class="ho2"> View Pets</a>
+       <div class="homeltin">
+        <img src="image/home1.png" alt="image">
+        <div class="cir">+</div>
+       </div>
+    </div>
+
+    <div class="homert">
+      <img src="image/foot.png" alt="image">
+    </div>
+
+  </div>
+
+
+
+<div class="home2out">
+  <h3>Why Choose Us</h3>
+
+  <div class="home2">
+
+    <div class="home2in">
+      <img src="image/home2.png" alt="image">
+      <p>"Health - Checked Pets"</p>
+    </div>
+    <div class="home2in">
+      <img src="image/home3.png" alt="image">
+      <p>"Nationalwide Reach"</p>
+    </div>
+    <div class="home2in trust">
+      <img src="image/home4.png" alt="image">
+      <p>"Trusted & Verified"</p>
+      <div class="place">
+        ✔ Trusted
+      </div>
+    </div>
+    <div class="home2in">
+      <img src="image/home5.png" alt="image">
+      <p>"Friendly Affection Owners"</p>
+    </div>
+    <div class="home2in">
+      <img src="image/home6.png" alt="image">
+      <p>"24/7 Support & Guidance"</p>
+    </div>
+  </div>
+
+</div>
+
+
+
+<div class="home3">
+  
+  <div class="home3lt">
+    <img src="image/home7.png" alt="image">
+  </div>
+
+  <div class="home3rt">
+    <h2>About Us</h2>
+    <h3>Adoption is not just about</h3>
+    <h4>giving a home, it's about gaining unconditional love</h4>
+    <p>At <span class="red">PETYZ</span>paws we believe every pet deserves a safe, loving, and caring home. Our <br> mission is to connect rescued and abandoned animals with compassionate families <br> who can provide them with the life they deserve.</p>
+  </div>
+
+</div>
+
+
+
+<div class="home4">
+   
+  <div class="home41">
+    <img src="image/CON4.png" alt="image">
+    <h3>Your Pet Adoption Journey</h3>
+    <p>Every journey begins with a single step... and <br>
+ends with a paw print on your heart</p>
+   </div>
+   
+   <img src="image/home8.png" alt="image" class="ho8">
+
+   <div class="home43">
+     <h3>Adopt Happiness, One Pet at a Time</h3>
+     <p><q>Adopting a pet may not change the world, but it will
+change the world for that pet.</q><br>
+    <q>Rescue the mistreated, save the injured, love the abandoned.</q></p>
+    <p><q>The best things in life are rescued. <br>
+A house is not a home without a paw print.</q></p>
+   </div>
+
+
+</div>
+
+
+
+<div class="faqout">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq">
+    <h4>1.How do I adopt a pet through your website?</h4>
+    <p>Simply browse available pets, click on the one you're interested in, and fill out the adoption form. Our
+team will guide you through the next steps.</p>
+  </div>
+  
+  <div class="faq">
+    <h4>2.Is there an adoption fee?</h4>
+    <p>es, most adoptions include a small fee to cover care, food, and medical expenses. Fees
+vary based on the pet and shelter.</p>
+  </div>
+  
+  <div class="faq">
+    <h4>3.Do you offer support after adoption?</h4>
+    <p>Yes, we offer post-adoption support and resources to help you and your new pet
+adjust smoothly,</p>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Footer section-->
+    <footer> 
+    <div class="footer">
+        <div class="foot">
+            <img src="image/logo.png" alt="image">
+        </div>
+
+        <div class="foot">
+            <li class="one">About Us</li>
+            <li>Who We Are</li>
+            <li>Our Mission</li>
+            <li>How It Works</li>
+            <li>Success Stories</li>
+        </div>
+
+        <div class="foot">
+            <li class="one">Quick Links</li>
+            <li>Browse Pets</li>
+            <li>Adopt a Pet</li>
+            <li>Donate</li>
+            <li>FAQs</li>
+            <li>Blog</li>
+        </div>
+
+        <div class="foot">
+            <li class="one">Contact & Social</li>
+            <li>123 Pet Street, Chennail, TN </li>
+            <li>+91 - 90000 - 12345</li>
+            <li>hello@pawfectmatch.com</li> <br>
+            <p>&copy;2025 Pawfect Match. All rights reserved.</p>
+            <p>Terms & Conditions | Privacy Policy</p>
+        </div>
+
+        <div class="foot">
+            <p>Follow Us On:</p>
+            <i class="bi bi-facebook social-icon" style="font-size:30px;"></i>&nbsp;&nbsp;
+<i class="bi bi-instagram social-icon" style="font-size:30px;"></i>&nbsp;&nbsp;
+<i class="bi bi-twitter social-icon" style="font-size:30px;background-color:red;color:white;border-radius: 10px;"></i>&nbsp;&nbsp;
+<i class="bi bi-youtube social-icon" style="font-size:30px;color:red;"></i>
+
+        </div>
+        <div class="foot">
+            <img src="image/foot.png" alt="image">
+        </div>
+    </div>
+    </footer>
+</body>
+</html>
